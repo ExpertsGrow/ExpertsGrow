@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 188" width="310" height="188" role="img" aria-label="Care and security">
+<rect x="1" y="1" width="308" height="186" rx="20" fill="#F6F1E7" stroke="#17140F" stroke-opacity=".12" stroke-width="2"/>
+<rect x="1" y="179" width="308" height="8" rx="4" fill="#E8582C" opacity=".9"/>
+<g transform="translate(22,20)"><rect width="52" height="52" rx="14" fill="#E8582C1F"/><path d="M26 14 L37 18 V27 C37 33 32 37 26 40 C20 37 15 33 15 27 V18 Z" stroke="#E8582C" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 27 L25 31 L32 23" stroke="#E8582C" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="22" y="100" font-family="Georgia,'Times New Roman',serif" font-size="23" font-weight="700" fill="#17140F">Care and security</text>
+<text x="22" y="123" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#17140F" fill-opacity=".72">Updates, backups, monitoring</text>
+<text x="22" y="141" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#17140F" fill-opacity=".72">and malware clean-up.</text>
+<text x="22" y="164" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#E8582C">Explore →</text>
+</svg>

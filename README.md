@@ -1,56 +1,66 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.svg" alt="Experts Grow: websites that get found and keep working" width="100%">
+</p>
 
-# Experts Grow
+<p align="center">
+  <a href="https://expertsgrow.com"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="https://expertsgrow.com/services/"><b>Services</b></a> &nbsp;·&nbsp;
+  <a href="#free-tools"><b>Free tools</b></a> &nbsp;·&nbsp;
+  <a href="https://expertsgrow.com/contact-us/"><b>Contact</b></a>
+</p>
 
-**WordPress, WooCommerce, Shopify, SEO and automation, built and looked after from Multan, Pakistan.**
-
-[![Website](https://img.shields.io/badge/Website-expertsgrow.com-E8582C?style=for-the-badge)](https://expertsgrow.com)
-[![Services](https://img.shields.io/badge/Services-What%20we%20do-1E3A2B?style=for-the-badge)](https://expertsgrow.com/services/)
-[![Contact](https://img.shields.io/badge/Contact-Start%20a%20project-17140F?style=for-the-badge)](https://expertsgrow.com/contact-us/)
-
-</div>
-
----
-
-## About us
-
-Experts Grow is a web and growth agency based in **Multan, Pakistan**. We build fast, search-friendly websites and online stores, keep them secure and healthy, and help them get found on Google. We work with clients in Pakistan and abroad.
-
-We write down what we learn. Our guides and tools come from real projects, and we share them openly so you can use them even if you never hire us.
+<p align="center">
+  Experts Grow is a web and growth agency in <b>Multan, Pakistan</b>.<br>
+  We build fast, search-friendly websites and online stores, keep them secure and healthy,<br>
+  and help them get found on Google, for clients in Pakistan and abroad.
+</p>
 
 ## What we do
 
-| Area | What it covers |
-|---|---|
-| **WordPress** | [Custom development](https://expertsgrow.com/services/wordpress-development/), [maintenance and support](https://expertsgrow.com/services/wordpress-maintenance-support/), [speed optimization](https://expertsgrow.com/services/wordpress-speed-optimization/), [migration](https://expertsgrow.com/services/wordpress-migration-services/), [malware removal](https://expertsgrow.com/services/wordpress-malware-removal-service/) |
-| **Online stores** | [WooCommerce development](https://expertsgrow.com/services/woocommerce-development/), [Shopify development](https://expertsgrow.com/services/shopify-development/), [WooCommerce to Shopify migration](https://expertsgrow.com/services/woocommerce-to-shopify-migration/) |
-| **SEO** | [SEO services](https://expertsgrow.com/services/seo-services/), technical SEO, indexing fixes, link building and local SEO |
-| **Automation** | [WhatsApp automation for WooCommerce](https://expertsgrow.com/services/whatsapp-automation-woocommerce/), [AI and workflow automation](https://expertsgrow.com/services/ai-workflow-automation/) |
-| **Apps** | [Mobile app development](https://expertsgrow.com/services/mobile-app-development/) |
+<table>
+  <tr>
+    <td width="33%"><a href="https://expertsgrow.com/services/wordpress-development/"><img src="assets/card-wordpress.svg" alt="WordPress development" width="100%"></a></td>
+    <td width="33%"><a href="https://expertsgrow.com/services/woocommerce-development/"><img src="assets/card-woocommerce.svg" alt="WooCommerce development" width="100%"></a></td>
+    <td width="33%"><a href="https://expertsgrow.com/services/shopify-development/"><img src="assets/card-shopify.svg" alt="Shopify development" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="33%"><a href="https://expertsgrow.com/services/seo-services/"><img src="assets/card-seo.svg" alt="SEO services" width="100%"></a></td>
+    <td width="33%"><a href="https://expertsgrow.com/services/ai-workflow-automation/"><img src="assets/card-automation.svg" alt="Automation" width="100%"></a></td>
+    <td width="33%"><a href="https://expertsgrow.com/services/wordpress-maintenance-support/"><img src="assets/card-care.svg" alt="WordPress care and security" width="100%"></a></td>
+  </tr>
+</table>
+
+We also build [mobile apps](https://expertsgrow.com/services/mobile-app-development/), move stores from [WooCommerce to Shopify](https://expertsgrow.com/services/woocommerce-to-shopify-migration/), and handle [WordPress migration](https://expertsgrow.com/services/wordpress-migration-services/) and [speed optimization](https://expertsgrow.com/services/wordpress-speed-optimization/).
 
 ## Free tools
 
-- **[Bulk Index Checker](https://expertsgrow.com/bulk-index-checker/)**: check whether your pages can be indexed by search engines, and submit URLs for indexing.
-- **[Speed Boost for WordPress](https://expertsgrow.com/wordpress-speed-plugin/)**: a free plugin that makes WordPress sites load faster.
-- **[WooCommerce to Shopify Redirect Map](https://expertsgrow.com/woocommerce-to-shopify-redirect-map/)**: turn your old store URLs into a redirect file for Shopify, in your browser.
+<table>
+  <tr>
+    <td width="33%"><a href="https://expertsgrow.com/bulk-index-checker/"><img src="assets/tool-index.svg" alt="Bulk Index Checker" width="100%"></a></td>
+    <td width="33%"><a href="https://expertsgrow.com/wordpress-speed-plugin/"><img src="assets/tool-speed.svg" alt="Speed Boost for WordPress" width="100%"></a></td>
+    <td width="33%"><a href="https://expertsgrow.com/woocommerce-to-shopify-redirect-map/"><img src="assets/tool-redirects.svg" alt="WooCommerce to Shopify Redirect Map" width="100%"></a></td>
+  </tr>
+</table>
 
 ## How we work
 
-- **Plain answers.** We explain what is wrong and what it will take, without jargon.
-- **Safe changes.** Backups first, tested updates, and a way back if something breaks.
-- **Search in mind.** Speed, structure and indexing are planned in from the start, not patched later.
-- **Honest scope.** We tell you what we can and cannot do before work begins.
+<table>
+  <tr>
+    <td width="50%"><img src="assets/p1.svg" alt="Plain answers" width="100%"></td>
+    <td width="50%"><img src="assets/p2.svg" alt="Safe changes" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/p3.svg" alt="Built for search" width="100%"></td>
+    <td width="50%"><img src="assets/p4.svg" alt="Honest scope" width="100%"></td>
+  </tr>
+</table>
 
 ## Open source
 
-Public tools and resources from our team will appear in the repositories on this profile. Watch or star this account to see them as they are released.
+Public tools and resources from our team will appear in the repositories on this profile. Follow this account to see them as they are released.
 
-## Get in touch
+<p align="center">
+  <a href="https://expertsgrow.com/contact-us/"><img src="assets/cta.svg" alt="Have a project in mind? Start a project with Experts Grow" width="100%"></a>
+</p>
 
-Tell us about your project through the [contact form](https://expertsgrow.com/contact-us/) and we will reply by email.
-
-<div align="center">
-
-**[expertsgrow.com](https://expertsgrow.com)**
-
-</div>
+<p align="center"><sub>Multan, Pakistan · <a href="https://expertsgrow.com">expertsgrow.com</a></sub></p>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 200" width="1280" height="200" role="img" aria-label="Start a project with Experts Grow">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8582C"/><stop offset="1" stop-color="#C9431A"/></linearGradient></defs>
+<rect width="1280" height="200" rx="24" fill="url(#g)"/>
+<circle cx="1180" cy="30" r="150" fill="#ffffff12"/><circle cx="1010" cy="190" r="90" fill="#ffffff10"/>
+<text x="64" y="86" font-family="Georgia,'Times New Roman',serif" font-size="40" font-weight="700" fill="#FFFFFF">Have a project in mind?</text>
+<text x="64" y="126" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#FFFFFF" fill-opacity=".9">Tell us what you need. We reply by email.</text>
+<g transform="translate(64,146)"><rect width="190" height="40" rx="20" fill="#17140F"/><text x="95" y="26" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Start a project →</text></g>
+</svg>
