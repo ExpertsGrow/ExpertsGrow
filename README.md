@@ -10,9 +10,7 @@
 </p>
 
 <p align="center">
-  Experts Grow is a web and growth agency in <b>Multan, Pakistan</b>.<br>
-  We build fast, search-friendly websites and online stores, keep them secure and healthy,<br>
-  and help them get found on Google, for clients in Pakistan and abroad.
+  Experts Grow is a web and growth agency in <b>Multan, Pakistan</b>. We build fast, search-friendly websites and online stores, keep them secure and healthy, and help them get found on Google, for clients in Pakistan and abroad.
 </p>
 
 ## What we do
