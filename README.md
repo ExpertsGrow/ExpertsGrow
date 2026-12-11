@@ -55,7 +55,10 @@ We also build [mobile apps](https://expertsgrow.com/services/mobile-app-developm
 
 ## Open source
 
-Public tools and resources from our team will appear in the repositories on this profile. Follow this account to see them as they are released.
+- **[experts-grow-speed-boost](https://github.com/ExpertsGrow/experts-grow-speed-boost)**: a free WordPress plugin to test speed, switch off front-end bloat and clean the database. Also on [WordPress.org](https://wordpress.org/plugins/experts-grow-speed-boost/).
+- **[woocommerce-to-shopify-redirect-map](https://github.com/ExpertsGrow/woocommerce-to-shopify-redirect-map)**: turn old WooCommerce URLs into a Shopify redirect CSV, in your browser.
+
+More tools and resources will be added here. Follow this account to see them as they are released.
 
 <p align="center">
   <a href="https://expertsgrow.com/contact-us/"><img src="assets/cta.svg" alt="Have a project in mind? Start a project with Experts Grow" width="100%"></a>
